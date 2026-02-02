@@ -1,0 +1,849 @@
+{
+  "info": {
+    "_postman_id": "5d24925d-d0e9-4168-90e3-eaa9d267436e",
+    "name": "Imtixon 3 oy Copy",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Register User",
+          "id": "28b980d2-dbe0-4703-ab9e-b00d0a7ef705",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"user1\",\n  \"password\": \"123456\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/register",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login User",
+          "id": "c55ac097-d09f-45e0-ad4e-75764fcd8454",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"user1\",\n  \"password\": \"123456\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "dddf9bce-992e-45a2-a2b3-2187262b4fc5"
+    },
+    {
+      "name": "Admins Auth",
+      "item": [
+        {
+          "name": "Login Admin",
+          "id": "ad024639-05b9-47cc-8f31-079cbda35b46",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"admin1\",\n  \"password\": \"123456\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/admins/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "admins",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "5b00a4cf-0d31-447d-86e8-dd6fb932817a"
+    },
+    {
+      "name": "Admins",
+      "item": [
+        {
+          "name": "Add admin",
+          "id": "b75fc085-1d8f-4543-a1b0-a5bfe0c36287",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"admin1\",\n  \"password\": \"123456\",\n  \"role\": \"ADMIN\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/admins/add",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "admins",
+                "add"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get all admins",
+          "id": "a12f4fe8-ee25-4345-bea4-b09f9c9e8099",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/admins/all",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "admins",
+                "all"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get admin by id",
+          "id": "f3cbae9b-6dc1-4423-8435-c33ee302d292",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/admins/one/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "admins",
+                "one",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update admin by id",
+          "id": "a9c72813-e061-4ec6-a14f-4951497f2f3b",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/admins/update/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "admins",
+                "update",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete admin by id",
+          "id": "6616fc82-5efe-45b4-a6ad-7dcaad284213",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/admins/delete/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "admins",
+                "delete",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "39ffc7fb-b6a1-47b0-8116-f1ec7b264761"
+    },
+    {
+      "name": "Branches",
+      "item": [
+        {
+          "name": "Add branch",
+          "id": "78d2fecc-fb95-4b4b-b490-feadfc925b2a",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Main branch\",\n  \"address\": \"Tashkent\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/branches/add",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "branches",
+                "add"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get all branches",
+          "id": "edbe6aa4-274f-4c45-a5b1-4155412ea49b",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/branches/all",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "branches",
+                "all"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get branch by id",
+          "id": "621ef0e5-c7fc-4d13-a6a9-42a258a9a7fb",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/branches/one/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "branches",
+                "one",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update branch by id",
+          "id": "1894119f-dd4b-40f7-90ee-8811e7a0db2f",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/branches/update/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "branches",
+                "update",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete branch by id",
+          "id": "313daf25-b3d8-4818-b090-ac2757765ba9",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/branches/delete/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "branches",
+                "delete",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "d619e30c-a5c6-49ee-a809-51f939f7d576"
+    },
+    {
+      "name": "Staffs",
+      "item": [
+        {
+          "name": "Get all staffs",
+          "id": "19af7284-c245-478d-865c-a8ad35c9b7dd",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/staffs/all",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "staffs",
+                "all"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get staff by id",
+          "id": "d4dc46d1-dd1c-4c3f-a8ee-e5f3e05db26d",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/staffs/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "staffs",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update staff by id",
+          "id": "11ce64cd-c55b-4ad8-8e43-c9c7760bc79e",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/staff/update/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "staff",
+                "update",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete staff by id",
+          "id": "9fa36a3d-9c9f-4eed-96ce-110e76896f75",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/staff/delete/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "staff",
+                "delete",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "c7df5dc2-7512-4108-8a4e-c9dc13bffe42"
+    },
+    {
+      "name": "Transports",
+      "item": [
+        {
+          "name": "Add transport",
+          "id": "0c2055c4-6c45-48ca-a43c-10af16165f32",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/transports/post",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "transports",
+                "post"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get all transports",
+          "id": "1ba5891d-3ac0-47d8-9533-c9cfe253b837",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/transports/all",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "transports",
+                "all"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get transport by id",
+          "id": "f7582d4d-d3d7-47cd-b8da-3b455d10cf09",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/transports/one/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "transports",
+                "one",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update transport by id",
+          "id": "c98bb072-6322-415a-a1b1-2acb036aefa4",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/transports/update/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "transports",
+                "update",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete transport by id",
+          "id": "28f61c37-2b37-40e0-9d22-bc3f9779678c",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/transports/delete/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "transports",
+                "delete",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "72a2e0c6-5018-488b-a4da-a06dcfe9b590"
+    },
+    {
+      "name": "Permissions",
+      "item": [
+        {
+          "name": "Add permission",
+          "id": "9d465c6e-f3c4-4f70-a7bb-8c3b37c21a4d",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/permissions/post",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "permissions",
+                "post"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get all permissions",
+          "id": "9b0a56ed-21b8-44ab-aa78-eee7e0666b1d",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/permissions/all",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "permissions",
+                "all"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get permission by admin id",
+          "id": "5cbe8b1e-b005-4da6-818f-a8980aebf184",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/permissions/one/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "permissions",
+                "one",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update permission by id",
+          "id": "39c272d6-54cb-46ab-8038-a591573688c8",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/permissions/update/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "permissions",
+                "update",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete permission by id",
+          "id": "173b87cf-03e8-464f-90c6-8cdad03c5673",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/permissions/delete/:id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "permissions",
+                "delete",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "b8f97edc-a43f-4ea7-a980-5704c01f7b1f"
+    }
+  ],
+  "variable": [
+    {
+      "id": "a78a4361-5cb0-483e-8c54-624890d95f5b",
+      "key": "base_url",
+      "value": "http://localhost:5000"
+    },
+    {
+      "id": "44aa71b4-2978-4732-9d2d-888a4e962b2c",
+      "key": "token",
+      "value": ""
+    }
+  ]
+}
