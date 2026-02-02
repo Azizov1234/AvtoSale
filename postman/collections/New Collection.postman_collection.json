@@ -1,0 +1,42 @@
+{
+  "info": {
+    "_postman_id": "cf91f8d7-aa64-4f06-9505-cebc74d90e44",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "id": "8215761a-0732-40a3-906a-03eb09972966",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://159.223.25.117:4545/api/register",
+          "protocol": "http",
+          "host": [
+            "159",
+            "223",
+            "25",
+            "117"
+          ],
+          "port": "4545",
+          "path": [
+            "api",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
